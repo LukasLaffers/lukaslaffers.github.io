@@ -364,7 +364,7 @@ Research Interests
 </div>
 </details>
 <details>
-<summary>Using LDA to Model Changes in Perceived Sentiment while Reading &ndash; an Explorative Analysis (with Ľuboš Steskal, <a href="https://lukaslaffers.github.io/files/hltia2016.pdf"><strong><em>HLTIA</em></strong>, 2016</a>)</summary>
+<summary>Using LDA to Model Changes in Perceived Sentiment while Reading &ndash; an Explorative Analysis (with Ľuboš Steskal, <a href="https://lukaslaffers.github.io/files/hltia2016.pdf"><strong><em>Workshop on Human Language Technology and Intelligent Applications (HLT-IA)</em></strong>, 2016</a>)</summary>
 <div class="reveal">
 <div class="abstract"><p>In this paper we address the question of human reading. We use an LDA based document classifier as a computational way to represent a person&rsquo;s mental state while she is engaged in reading. To illustrate the behaviour of our approach, we will analyze a corpus of climate change related blogs covering both sceptical and accepting positions in the debate. We show that the model exhibits many desirable properties for reading analysis and we will use it to infer the latent sentiment of a person while reading a given text. We then use this method to compare how different people perceive the same document and argue for potential use-cases of such a method.</p></div>
 </div>
