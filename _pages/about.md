@@ -14,7 +14,7 @@ About me
 
 I am an econometrician working on causal inference, machine learning methods for causal analysis, and labor economics.
 
-I am currently a researcher at the [Institute of Economic Research of the Slovak Academy of Sciences](https://ekonom.sav.sk/en) in Bratislava.
+I am a researcher at the [Institute of Economic Research of the Slovak Academy of Sciences](https://ekonom.sav.sk/en) in Bratislava.
 
 I teach PhD Econometrics at Bratislava University of Economics and Business and Masaryk University, and MSc Optimisation and microeconomic theory at NHH.
 
